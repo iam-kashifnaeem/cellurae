@@ -1,0 +1,90 @@
+[
+  {
+    "name": "Background (Black)",
+    "hex": "#0B0B0D",
+    "rgb": [
+      11,
+      11,
+      13
+    ],
+    "hsl": "240 7% 4%",
+    "usage": "Primary background \u2014 pages, sections"
+  },
+  {
+    "name": "Charcoal (Card)",
+    "hex": "#1D1D20",
+    "rgb": [
+      29,
+      29,
+      32
+    ],
+    "hsl": "240 5% 12%",
+    "usage": "Cards, elevated surfaces"
+  },
+  {
+    "name": "Gold (Primary)",
+    "hex": "#C0A272",
+    "rgb": [
+      192,
+      162,
+      114
+    ],
+    "hsl": "37 38% 60%",
+    "usage": "Logo, primary buttons, headlines, accents"
+  },
+  {
+    "name": "Gold Light",
+    "hex": "#DBC094",
+    "rgb": [
+      219,
+      192,
+      148
+    ],
+    "hsl": "37 50% 72%",
+    "usage": "Gradient highlight, hover states"
+  },
+  {
+    "name": "Lavender (Accent)",
+    "hex": "#B185D1",
+    "rgb": [
+      177,
+      133,
+      209
+    ],
+    "hsl": "275 45% 67%",
+    "usage": "Secondary accent, soft highlights"
+  },
+  {
+    "name": "Foreground (Off-White)",
+    "hex": "#E0E0E0",
+    "rgb": [
+      224,
+      224,
+      224
+    ],
+    "hsl": "0 0% 88%",
+    "usage": "Body text on dark backgrounds"
+  },
+  {
+    "name": "Muted Foreground",
+    "hex": "#8C8C8C",
+    "rgb": [
+      140,
+      140,
+      140
+    ],
+    "hsl": "0 0% 55%",
+    "usage": "Captions, secondary text"
+  },
+  {
+    "name": "Border",
+    "hex": "#303036",
+    "rgb": [
+      48,
+      48,
+      54
+    ],
+    "hsl": "240 5% 20%",
+    "usage": "Dividers, hairlines"
+  }
+]

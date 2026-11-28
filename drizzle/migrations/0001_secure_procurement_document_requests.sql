@@ -1,0 +1,17 @@
+CREATE TABLE public.procurement_document_requests (id uuid PRIMARY KEY DEFAULT gen_random_uuid(), inquiry_id uuid NOT NULL REFERENCES public.business_inquiries(id), token text NOT NULL DEFAULT encode(gen_random_bytes(32),'hex') UNIQUE, expires_at timestamptz NOT NULL DEFAULT now()+interval '7 days', created_at timestamptz NOT NULL DEFAULT now());
+GRANT SELECT,INSERT,UPDATE ON public.procurement_document_requests TO authenticated;
+GRANT ALL ON public.procurement_document_requests TO service_role;
+ALTER TABLE public.procurement_document_requests ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Admins manage document requests" ON public.procurement_document_requests FOR ALL TO authenticated USING(public.has_role(auth.uid(),'admin')) WITH CHECK(public.has_role(auth.uid(),'admin'));
+CREATE TABLE public.procurement_documents (id uuid PRIMARY KEY DEFAULT gen_random_uuid(), request_id uuid NOT NULL REFERENCES public.procurement_document_requests(id), storage_path text NOT NULL UNIQUE, original_name text NOT NULL, uploaded_at timestamptz NOT NULL DEFAULT now());
+GRANT SELECT ON public.procurement_documents TO authenticated;
+GRANT ALL ON public.procurement_documents TO service_role;
+ALTER TABLE public.procurement_documents ENABLE ROW LEVEL SECURITY;
+CREATE POLICY "Admins read procurement documents" ON public.procurement_documents FOR SELECT TO authenticated USING(public.has_role(auth.uid(),'admin'));
+CREATE POLICY "Admins read procurement files" ON storage.objects FOR SELECT TO authenticated USING(bucket_id='procurement-documents' AND public.has_role(auth.uid(),'admin'));
+CREATE POLICY "Admins remove procurement files" ON storage.objects FOR DELETE TO authenticated USING(bucket_id='procurement-documents' AND public.has_role(auth.uid(),'admin'));
+REVOKE SELECT ON public.collection_services FROM authenticated;
+GRANT SELECT(slug,name,description,audience,status,service_location,booking_method,price_cents,duration_minutes,preparation_instructions,availability,cta_destination,updated_at) ON public.collection_services TO authenticated;
+CREATE FUNCTION public.admin_collection_services() RETURNS SETOF public.collection_services LANGUAGE plpgsql SECURITY DEFINER SET search_path=public AS $$ BEGIN IF NOT public.has_role(auth.uid(),'admin') THEN RAISE EXCEPTION 'Administrator access required'; END IF; RETURN QUERY SELECT * FROM public.collection_services ORDER BY name; END; $$;
+REVOKE ALL ON FUNCTION public.admin_collection_services() FROM PUBLIC;
+GRANT EXECUTE ON FUNCTION public.admin_collection_services() TO authenticated,service_role;

@@ -1,0 +1,26 @@
+CelluRae — Typography
+============================================================
+
+HEADINGS / DISPLAY
+  Family:  Cormorant Garamond
+  Weights: 300, 400, 500, 600, 700
+  Italic:  300, 400 italic
+  Source:  https://fonts.google.com/specimen/Cormorant+Garamond
+  Use for: H1, H2, H3, hero headlines, section titles.
+
+BODY / UI / BUTTONS
+  Family:  Raleway
+  Weights: 300, 400, 500, 600, 700
+  Source:  https://fonts.google.com/specimen/Raleway
+  Use for: paragraphs, navigation, buttons, labels, inputs.
+  Mobile minimum: 16px to prevent iOS auto-zoom.
+
+SCRIPT / TAGLINE ONLY
+  Family:  Great Vibes
+  Weight:  400
+  Source:  https://fonts.google.com/specimen/Great+Vibes
+  Use for: the tagline "Precision Health. Elevated Living." in gold ONLY.
+  Never use for body, UI, or paragraph text.
+
+CSS @import (drop into any landing page):
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Great+Vibes&family=Raleway:wght@300;400;500;600;700&display=swap');

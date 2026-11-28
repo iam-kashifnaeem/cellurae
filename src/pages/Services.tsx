@@ -1,0 +1,5 @@
+import ServiceGuide from "@/components/collection/ServiceGuide";
+import heroImg from "@/assets/lab-phlebotomy.jpg";
+import SiteLayout from "@/components/collection/SiteLayout";
+import ServiceCards from "@/components/collection/ServiceCards";
+export default function Services(){return <SiteLayout image={heroImg} imageAlt="Professional laboratory specimen collection" title="Testing & Screening Services." intro="Drug testing, DNA collections, fingerprinting, laboratory collection services, and workforce screening solutions for individuals and businesses." eyebrow="Services" path="/services"><section className="py-16 px-5"><div className="max-w-6xl mx-auto"><p className="text-muted-foreground leading-relaxed mb-9 max-w-3xl">Choose a service to request an appointment or send an inquiry. Collection is distinct from independent laboratory analysis and medical review, which are performed by authorized partners where required.</p><ServiceCards /><div className="mt-12 max-w-3xl"><ServiceGuide /></div></div></section></SiteLayout>}

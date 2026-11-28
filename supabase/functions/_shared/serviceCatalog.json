@@ -1,0 +1,430 @@
+[
+ {
+  "category": "Drug & Alcohol Testing",
+  "page": "/services/drug-alcohol-testing",
+  "services": [
+   {
+    "id": "dot-drug-test",
+    "name": "DOT Drug Testing",
+    "summary": "Federally regulated urine collection for safety-sensitive employees.",
+    "page": "/services/dot-drug-testing",
+    "activationSlug": "dot-drug-testing",
+    "keywords": [
+     "dot",
+     "dot drug test",
+     "cdl",
+     "trucking",
+     "fmcsa"
+    ]
+   },
+   {
+    "id": "non-dot-drug-test",
+    "name": "Non-DOT Drug Testing",
+    "summary": "Urine collection that follows your employer's own testing policy.",
+    "page": "/services/non-dot-drug-testing",
+    "activationSlug": "non-dot-drug-testing",
+    "keywords": [
+     "drug test",
+     "urine test",
+     "workplace drug test"
+    ]
+   },
+   {
+    "id": "pre-employment-drug-screen",
+    "name": "Pre-Employment Drug Screening",
+    "summary": "Collection for new hires — DOT or non-DOT, as your employer requires.",
+    "page": "/services/drug-testing",
+    "activationSlug": "drug-testing",
+    "keywords": [
+     "pre-employment",
+     "new hire drug test"
+    ]
+   },
+   {
+    "id": "random-drug-screen",
+    "name": "Random Drug Screening",
+    "summary": "Collections for employer random testing programs.",
+    "page": "/services/drug-testing",
+    "activationSlug": "drug-testing",
+    "keywords": [
+     "random testing"
+    ]
+   },
+   {
+    "id": "post-accident-screen",
+    "name": "Post-Accident Screening",
+    "summary": "Timely collection after a workplace or vehicle incident.",
+    "page": "/services/drug-testing",
+    "activationSlug": "drug-testing",
+    "keywords": [
+     "post-accident",
+     "after accident"
+    ]
+   },
+   {
+    "id": "reasonable-suspicion-screen",
+    "name": "Reasonable Suspicion Screening",
+    "summary": "Collection when a trained supervisor documents reasonable suspicion.",
+    "page": "/services/drug-testing",
+    "activationSlug": "drug-testing",
+    "keywords": [
+     "reasonable suspicion",
+     "reasonable cause"
+    ]
+   },
+   {
+    "id": "return-to-duty-collection",
+    "name": "Return-to-Duty & Follow-Up",
+    "summary": "Collections required before and after returning to safety-sensitive work.",
+    "page": "/services/dot-drug-testing",
+    "activationSlug": "dot-drug-testing",
+    "keywords": [
+     "return to duty",
+     "follow-up testing",
+     "sap"
+    ]
+   },
+   {
+    "id": "hair-drug-test",
+    "name": "Hair Drug Testing",
+    "summary": "A small hair sample collected with a sealed kit for laboratory testing.",
+    "page": "/services/drug-alcohol-testing#hair-drug-test",
+    "activationSlug": "specialty-collection",
+    "keywords": [
+     "hair test",
+     "hair follicle"
+    ]
+   },
+   {
+    "id": "breath-alcohol-test",
+    "name": "Breath Alcohol Testing",
+    "summary": "Breath testing with approved equipment for DOT and non-DOT programs.",
+    "page": "/services/breath-alcohol-testing",
+    "activationSlug": "breath-alcohol-testing",
+    "keywords": [
+     "breathalyzer",
+     "alcohol test",
+     "bat"
+    ]
+   }
+  ]
+ },
+ {
+  "category": "Lab & Mobile Services",
+  "page": "/services/lab-mobile-services",
+  "services": [
+   {
+    "id": "phlebotomy-blood-draw",
+    "name": "Phlebotomy & Blood Draws",
+    "summary": "A professional blood draw using the tubes your lab order requires.",
+    "page": "/services/lab-collection",
+    "activationSlug": "lab-collection",
+    "keywords": [
+     "blood draw",
+     "phlebotomy",
+     "blood work",
+     "labs"
+    ]
+   },
+   {
+    "id": "lab-specimen-collection",
+    "name": "Laboratory Specimen Collection",
+    "summary": "Collection of ordered specimens, labeled and packaged for your laboratory.",
+    "page": "/services/lab-collection",
+    "activationSlug": "lab-collection",
+    "keywords": [
+     "specimen collection",
+     "lab test"
+    ]
+   },
+   {
+    "id": "lab-kit-collection",
+    "name": "Laboratory Kit Collections",
+    "summary": "Help completing a collection kit sent to you by a laboratory.",
+    "page": "/services/specialty-testing#lab-kit-collection",
+    "activationSlug": "specialty-collection",
+    "keywords": [
+     "lab kit",
+     "test kit",
+     "shipping kit"
+    ]
+   },
+   {
+    "id": "mobile-phlebotomy",
+    "name": "Mobile Phlebotomy",
+    "summary": "A blood draw at your home or office within our service area.",
+    "page": "/services/mobile-collection",
+    "activationSlug": "mobile-collection",
+    "keywords": [
+     "mobile lab",
+     "mobile blood draw",
+     "home blood draw"
+    ]
+   },
+   {
+    "id": "mobile-workplace-screening",
+    "name": "Mobile Workplace Screening",
+    "summary": "Our collectors come to your worksite for group or scheduled screening.",
+    "page": "/services/mobile-collection",
+    "activationSlug": "mobile-collection",
+    "keywords": [
+     "onsite testing",
+     "workplace screening"
+    ]
+   },
+   {
+    "id": "onsite-employer-collection",
+    "name": "On-Site Employer Collections",
+    "summary": "Recurring on-site collection days for employers.",
+    "page": "/services/mobile-collection",
+    "activationSlug": "mobile-collection",
+    "keywords": [
+     "on-site",
+     "employer collection"
+    ]
+   }
+  ]
+ },
+ {
+  "category": "DNA Testing",
+  "page": "/services/dna-testing",
+  "services": [
+   {
+    "id": "legal-paternity-dna",
+    "name": "Legal Paternity DNA Test",
+    "summary": "Chain-of-custody collection for court, child support or legal records.",
+    "page": "/services/dna-testing#legal-paternity-dna",
+    "activationSlug": "dna-testing",
+    "keywords": [
+     "legal paternity",
+     "court dna",
+     "child support"
+    ]
+   },
+   {
+    "id": "non-legal-paternity-dna",
+    "name": "Non-Legal Paternity DNA Test",
+    "summary": "Private paternity testing for personal peace of mind.",
+    "page": "/services/dna-testing#non-legal-paternity-dna",
+    "activationSlug": "dna-testing",
+    "keywords": [
+     "paternity test",
+     "peace of mind dna"
+    ]
+   },
+   {
+    "id": "relationship-dna",
+    "name": "Relationship DNA Test",
+    "summary": "Testing for grandparents, aunts, uncles and other relatives.",
+    "page": "/services/dna-testing#relationship-dna",
+    "activationSlug": "dna-testing",
+    "keywords": [
+     "grandparent dna",
+     "relationship test"
+    ]
+   },
+   {
+    "id": "maternity-dna",
+    "name": "Maternity DNA Test",
+    "summary": "Confirms a biological mother–child relationship.",
+    "page": "/services/dna-testing#maternity-dna",
+    "activationSlug": "dna-testing",
+    "keywords": [
+     "maternity test"
+    ]
+   },
+   {
+    "id": "sibling-dna",
+    "name": "Sibling DNA Test",
+    "summary": "Shows whether siblings share one or both biological parents.",
+    "page": "/services/dna-testing#sibling-dna",
+    "activationSlug": "dna-testing",
+    "keywords": [
+     "sibling test",
+     "brother sister dna"
+    ]
+   },
+   {
+    "id": "immigration-dna",
+    "name": "Immigration DNA Test",
+    "summary": "Collection following AABB-accredited laboratory and embassy or USCIS instructions.",
+    "page": "/services/dna-testing#immigration-dna",
+    "activationSlug": "dna-testing",
+    "keywords": [
+     "immigration dna",
+     "uscis dna",
+     "embassy dna"
+    ]
+   }
+  ]
+ },
+ {
+  "category": "Fingerprinting & Background Screening",
+  "page": "/services/fingerprinting-background-screening",
+  "services": [
+   {
+    "id": "livescan-fingerprinting",
+    "name": "Live Scan Fingerprinting",
+    "summary": "Digital prints captured on an electronic scanner and submitted electronically where approved.",
+    "page": "/services/fingerprinting",
+    "activationSlug": "fingerprinting",
+    "keywords": [
+     "live scan",
+     "digital fingerprints",
+     "electronic fingerprinting"
+    ]
+   },
+   {
+    "id": "ink-fingerprinting",
+    "name": "Ink Fingerprinting",
+    "summary": "Fingerprints rolled onto the FD-258 or agency card you bring.",
+    "page": "/services/fingerprinting",
+    "activationSlug": "fingerprinting",
+    "keywords": [
+     "ink card",
+     "fd-258",
+     "fingerprint card",
+     "nursing license fingerprints"
+    ]
+   },
+   {
+    "id": "employment-background-screening",
+    "name": "Employment Background Screening",
+    "summary": "Background screening coordination for employers, with candidate consent.",
+    "page": "/services/background-screening",
+    "activationSlug": "background-screening",
+    "keywords": [
+     "background check",
+     "background screening"
+    ]
+   },
+   {
+    "id": "i9-verification-support",
+    "name": "I-9 Verification Support",
+    "summary": "Help for employers completing Form I-9 document review with new hires.",
+    "page": "/services/background-screening",
+    "activationSlug": "background-screening",
+    "keywords": [
+     "i-9",
+     "i9",
+     "employment eligibility"
+    ]
+   }
+  ]
+ },
+ {
+  "category": "Specialty Testing",
+  "page": "/services/specialty-testing",
+  "services": [
+   {
+    "id": "gender-reveal-test",
+    "name": "Early Gender Reveal Testing",
+    "summary": "A small blood sample collected and sent to a laboratory partner that reports baby's gender.",
+    "page": "/services/specialty-testing#gender-reveal-test",
+    "activationSlug": "specialty-collection",
+    "keywords": [
+     "gender reveal",
+     "baby gender",
+     "boy or girl"
+    ]
+   },
+   {
+    "id": "paramedical-insurance",
+    "name": "Paramedical Insurance Services",
+    "summary": "Specimen collection and measurements requested for a life insurance application.",
+    "page": "/services/specialty-testing#paramedical-insurance",
+    "activationSlug": "specialty-collection",
+    "keywords": [
+     "insurance exam",
+     "paramedical",
+     "life insurance labs"
+    ]
+   },
+   {
+    "id": "wellness-dna",
+    "name": "Health & Wellness DNA Testing",
+    "summary": "Educational genetic wellness insights through approved laboratory-partner tests.",
+    "page": "/services/weight-management-dna-testing",
+    "activationSlug": "weight-management-dna-testing",
+    "keywords": [
+     "genetic wellness",
+     "wellness dna",
+     "health dna"
+    ]
+   },
+   {
+    "id": "lab-kit-collection-specialty",
+    "name": "Specialized Laboratory Kit Collections",
+    "summary": "Assistance with approved laboratory-partner kits and specialty specimens.",
+    "page": "/services/specialty-testing#lab-kit-collection",
+    "activationSlug": "specialty-collection",
+    "keywords": [
+     "specialty kit",
+     "specialty specimen"
+    ]
+   }
+  ]
+ },
+ {
+  "category": "Weight Management & Wellness",
+  "page": "/wellness",
+  "services": [
+   {
+    "id": "weight-management-dna",
+    "name": "Weight Management DNA Testing",
+    "summary": "Laboratory-partner genetic testing on selected nutrition, metabolism and weight traits.",
+    "page": "/services/weight-management-dna-testing",
+    "activationSlug": "weight-management-dna-testing",
+    "keywords": [
+     "weight loss dna",
+     "weight-loss dna",
+     "metabolism dna",
+     "weight management"
+    ]
+   },
+   {
+    "id": "weight-loss-support",
+    "name": "Weight Loss Support",
+    "summary": "Lifestyle education, healthy habits and sustainable goals.",
+    "page": "/wellness/weight-management",
+    "activationSlug": "weight-management-dna-testing",
+    "keywords": [
+     "weight loss",
+     "lose weight"
+    ]
+   },
+   {
+    "id": "healthy-weight-gain",
+    "name": "Healthy Weight Gain Support",
+    "summary": "Education on reaching and keeping a healthy weight.",
+    "page": "/wellness/weight-management#weight-gain",
+    "activationSlug": "weight-management-dna-testing",
+    "keywords": [
+     "weight gain",
+     "gain weight"
+    ]
+   },
+   {
+    "id": "weight-maintenance",
+    "name": "Weight Maintenance",
+    "summary": "Long-term habits and accountability.",
+    "page": "/wellness/weight-management#maintenance",
+    "activationSlug": "weight-management-dna-testing",
+    "keywords": [
+     "maintain weight"
+    ]
+   },
+   {
+    "id": "nutrition-lifestyle-education",
+    "name": "Nutrition & Lifestyle Education",
+    "summary": "Practical resources for informed wellness decisions.",
+    "page": "/wellness/nutrition-lifestyle",
+    "activationSlug": "weight-management-dna-testing",
+    "keywords": [
+     "nutrition",
+     "lifestyle"
+    ]
+   }
+  ]
+ }
+]

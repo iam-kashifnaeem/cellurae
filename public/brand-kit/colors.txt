@@ -1,0 +1,51 @@
+CelluRae — Color Palette
+================================================
+
+Background (Black)
+  HEX: #0B0B0D
+  RGB: 11, 11, 13
+  HSL: 240 7% 4%
+  Usage: Primary background — pages, sections
+
+Charcoal (Card)
+  HEX: #1D1D20
+  RGB: 29, 29, 32
+  HSL: 240 5% 12%
+  Usage: Cards, elevated surfaces
+
+Gold (Primary)
+  HEX: #C0A272
+  RGB: 192, 162, 114
+  HSL: 37 38% 60%
+  Usage: Logo, primary buttons, headlines, accents
+
+Gold Light
+  HEX: #DBC094
+  RGB: 219, 192, 148
+  HSL: 37 50% 72%
+  Usage: Gradient highlight, hover states
+
+Lavender (Accent)
+  HEX: #B185D1
+  RGB: 177, 133, 209
+  HSL: 275 45% 67%
+  Usage: Secondary accent, soft highlights
+
+Foreground (Off-White)
+  HEX: #E0E0E0
+  RGB: 224, 224, 224
+  HSL: 0 0% 88%
+  Usage: Body text on dark backgrounds
+
+Muted Foreground
+  HEX: #8C8C8C
+  RGB: 140, 140, 140
+  HSL: 0 0% 55%
+  Usage: Captions, secondary text
+
+Border
+  HEX: #303036
+  RGB: 48, 48, 54
+  HSL: 240 5% 20%
+  Usage: Dividers, hairlines
+

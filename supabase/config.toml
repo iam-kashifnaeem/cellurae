@@ -1,0 +1,33 @@
+project_id = "ecpgksoutzuyjmyfnmdg"
+
+[functions.process-email-queue]
+verify_jwt = true
+
+[functions.send-transactional-email]
+verify_jwt = true
+
+[functions.preview-transactional-email]
+verify_jwt = false
+
+[functions.handle-email-unsubscribe]
+verify_jwt = false
+
+[functions.handle-email-suppression]
+verify_jwt = false
+
+[functions.create-checkout]
+verify_jwt = false
+
+[functions.payments-webhook]
+verify_jwt = false
+
+[functions.set-stripe-tax-codes]
+verify_jwt = false
+
+[functions.sync-stripe-product]
+verify_jwt = false
+
+[functions.get-agreement-signed-url]
+verify_jwt = false
+
+

@@ -1,0 +1,55 @@
+{
+  "version": "7",
+  "dialect": "postgresql",
+  "entries": [
+    {
+      "idx": 0,
+      "version": "7",
+      "when": 1793734922632,
+      "tag": "0000_collection_catalog_and_business_inquiries",
+      "breakpoints": true
+    },
+    {
+      "idx": 1,
+      "version": "7",
+      "when": 1793735562305,
+      "tag": "0001_secure_procurement_document_requests",
+      "breakpoints": true
+    },
+    {
+      "idx": 2,
+      "version": "7",
+      "when": 1793735815464,
+      "tag": "0002_restrict_catalog_private_columns",
+      "breakpoints": true
+    },
+    {
+      "idx": 3,
+      "version": "7",
+      "when": 1793807789782,
+      "tag": "0003_migration",
+      "breakpoints": true
+    },
+    {
+      "idx": 4,
+      "version": "7",
+      "when": 1793809492382,
+      "tag": "0004_add_weight_management_dna_service",
+      "breakpoints": true
+    },
+    {
+      "idx": 5,
+      "version": "7",
+      "when": 1793812050087,
+      "tag": "0005_durable_website_inquiry_submission",
+      "breakpoints": true
+    },
+    {
+      "idx": 6,
+      "version": "7",
+      "when": 1793812374509,
+      "tag": "0006_preserve_service_inquiries_without_activation",
+      "breakpoints": true
+    }
+  ]
+}
