@@ -1,7 +1,7 @@
 import { useEffect, useState } from "react";
 import { Link, useParams } from "react-router-dom";
 import { motion } from "framer-motion";
-import { supabase } from "@/integrations/supabase/client";
+import { publishedProducts } from "@/data/digitalProducts";
 import Navbar from "@/components/Navbar";
 import BackNav from "@/components/BackNav";
 import ContactFooter from "@/components/ContactFooter";
@@ -36,17 +36,11 @@ const GuideDetail = () => {
   useEffect(() => {
     if (!slug) return;
     document.title = "CelluRae Wellness Guide";
-    supabase
-      .from("digital_products")
-      .select("id, slug, title, short_description, full_details, whats_included, who_its_for, how_to_use, expected_focus, category, price_cents, compare_at_price_cents, stripe_price_id, stripe_payment_link, cover_image_url")
-      .eq("slug", slug)
-      .eq("status", "published")
-      .maybeSingle()
-      .then(({ data }) => {
-        setProduct(data as Product | null);
-        if (data?.title) document.title = `${data.title} — CelluRae`;
-        setLoading(false);
-      });
+    const p = publishedProducts().find(x => x.slug === slug);
+    // Checkout opens the GHL link resolved by slug in StripeCheckoutModal.
+    setProduct(p ? { ...p, stripe_price_id: p.slug, stripe_payment_link: null } : null);
+    if (p?.title) document.title = `${p.title} — CelluRae`;
+    setLoading(false);
   }, [slug]);
 
   if (loading) return (

@@ -1,48 +1,28 @@
-import { forwardRef, useEffect, useState } from "react";
+import { forwardRef, useEffect } from "react";
 import { createPortal } from "react-dom";
-import { EmbeddedCheckoutProvider, EmbeddedCheckout } from "@stripe/react-stripe-js";
-import { getStripe, getStripeEnvironment, isStripeConfigured } from "@/lib/stripe";
-import { supabase } from "@/integrations/supabase/client";
 import { X, Loader2 } from "lucide-react";
+import { checkoutUrlFor } from "@/data/checkoutLinks";
 
 interface Props {
+  /** Checkout id: a community plan key or a digital product slug (see src/data/checkoutLinks.ts). */
   priceId: string;
   customerEmail?: string;
   productTitle: string;
   onClose: () => void;
 }
 
+/** Sends the visitor to the GoHighLevel payment link for this item, or explains how to purchase. */
 export const StripeCheckoutModal = forwardRef<HTMLDivElement, Props>(function StripeCheckoutModal(
-  { priceId, customerEmail, productTitle, onClose },
+  { priceId, productTitle, onClose },
   ref,
 ) {
-  const [error, setError] = useState<string | null>(null);
-  const [ready, setReady] = useState(false);
+  const url = checkoutUrlFor(priceId);
 
   useEffect(() => {
+    if (url) { window.location.assign(url); return; }
     document.body.style.overflow = "hidden";
     return () => { document.body.style.overflow = ""; };
-  }, []);
-
-  const fetchClientSecret = async (): Promise<string> => {
-    const isCommunity = priceId.startsWith("community_");
-    const returnUrl = `${window.location.origin}/checkout/return?session_id={CHECKOUT_SESSION_ID}${isCommunity ? "&type=community" : ""}`;
-    const { data, error } = await supabase.functions.invoke("create-checkout", {
-      body: {
-        priceId,
-        customerEmail,
-        returnUrl,
-        environment: getStripeEnvironment(),
-      },
-    });
-    if (error || !data?.clientSecret) {
-      const msg = error?.message || data?.error || "Failed to start checkout";
-      setError(msg);
-      throw new Error(msg);
-    }
-    setReady(true);
-    return data.clientSecret as string;
-  };
+  }, [url]);
 
   const content = (
     <div ref={ref} className="fixed inset-0 z-[200] bg-background/90 backdrop-blur-sm flex items-start justify-center overflow-y-auto p-4 sm:p-8">
@@ -52,16 +32,14 @@ export const StripeCheckoutModal = forwardRef<HTMLDivElement, Props>(function St
             <div className="text-[10px] uppercase tracking-[0.3em] text-primary/70">Secure checkout</div>
             <div className="font-display text-base text-foreground mt-0.5 line-clamp-1">{productTitle}</div>
           </div>
-          <button
-            onClick={onClose}
-            aria-label="Close checkout"
-            className="text-foreground/60 hover:text-foreground p-2"
-          >
+          <button onClick={onClose} aria-label="Close checkout" className="text-foreground/60 hover:text-foreground p-2">
             <X size={18} />
           </button>
         </div>
-        <div className="p-2 sm:p-4 min-h-[400px]">
-          {!isStripeConfigured() ? (
+        <div className="p-2 sm:p-4 min-h-[200px]">
+          {url ? (
+            <div className="flex justify-center items-center py-20"><Loader2 className="animate-spin text-primary" /></div>
+          ) : (
             <div className="p-8 text-center text-sm text-foreground/70 space-y-3">
               <p className="text-foreground font-medium">Checkout is not yet available on this site.</p>
               <p className="text-foreground/60">
@@ -70,19 +48,6 @@ export const StripeCheckoutModal = forwardRef<HTMLDivElement, Props>(function St
                 to complete your purchase.
               </p>
             </div>
-          ) : error ? (
-            <div className="p-6 text-center text-sm text-red-400">{error}</div>
-          ) : (
-            <>
-              {!ready && (
-                <div className="flex justify-center items-center py-20">
-                  <Loader2 className="animate-spin text-primary" />
-                </div>
-              )}
-              <EmbeddedCheckoutProvider stripe={getStripe()} options={{ fetchClientSecret }}>
-                <EmbeddedCheckout />
-              </EmbeddedCheckoutProvider>
-            </>
           )}
         </div>
       </div>

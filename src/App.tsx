@@ -21,11 +21,6 @@ import Guides from "./pages/Guides.tsx";
 import Resources from "./pages/Resources.tsx";
 import GuideDetail from "./pages/GuideDetail.tsx";
 import NotFound from "./pages/NotFound.tsx";
-import Auth from "./pages/Auth.tsx";
-import ResetPassword from "./pages/ResetPassword.tsx";
-import Admin from "./pages/Admin.tsx";
-import SignAgreement from "./pages/SignAgreement.tsx";
-import Unsubscribe from "./pages/Unsubscribe.tsx";
 import JoinCommunity from "./pages/JoinCommunity.tsx";
 import CheckoutReturn from "./pages/CheckoutReturn.tsx";
 import Ecosystem from "./pages/Ecosystem.tsx";
@@ -37,12 +32,10 @@ import BusinessSolutions from "./pages/BusinessSolutions";
 import CollectionBooking from "./pages/CollectionBooking";
 import GovernmentSolutions from "./pages/GovernmentSolutions";
 import WellnessDivision from "./pages/WellnessDivision";
-import ProcurementUpload from "./pages/ProcurementUpload";
 import CollectionInformation from "./pages/CollectionInformation";
 import ServiceCategoryPage from "./pages/ServiceCategoryPage";
 import { collectionContent, audienceContent } from "@/data/collectionContent";
 
-import { PaymentTestModeBanner } from "@/components/PaymentTestModeBanner";
 
 const queryClient = new QueryClient();
 
@@ -53,7 +46,6 @@ const App = () => (
       <Sonner />
       <BrowserRouter>
         <ScrollToTop />
-        <PaymentTestModeBanner />
         
 
         <Routes>
@@ -82,7 +74,6 @@ const App = () => (
           {collectionContent.filter(c => !["dna-testing","specialty-collection"].includes(c.slug)).map(c => <Route key={c.slug} path={`/services/${c.slug}`} element={<CollectionService slug={c.slug}/>} />)}
           {audienceContent.map(c => <Route key={c.path} path={c.path} element={<BusinessSolutions/>} />)}
           <Route path="/book" element={<CollectionBooking/>}/>
-          <Route path="/procurement/upload" element={<ProcurementUpload/>}/>
           <Route path="/government" element={<GovernmentSolutions/>}/>
           <Route path="/wellness" element={<WellnessDivision/>}/>
           <Route path="/wellness/weight-management" element={<WellnessDivision topic="weight-management"/>}/>
@@ -93,11 +84,6 @@ const App = () => (
           <Route path="/resources" element={<Resources />} />
           <Route path="/guides" element={<Navigate to="/resources" replace />} />
           <Route path="/guides/:slug" element={<GuideDetail />} />
-          <Route path="/auth" element={<Auth />} />
-          <Route path="/reset-password" element={<ResetPassword />} />
-          <Route path="/admin" element={<Admin />} />
-          <Route path="/sign-agreement/:token" element={<SignAgreement />} />
-          <Route path="/unsubscribe" element={<Unsubscribe />} />
           <Route path="/join-community" element={<JoinCommunity />} />
           <Route path="/checkout/return" element={<CheckoutReturn />} />
           <Route path="*" element={<NotFound />} />

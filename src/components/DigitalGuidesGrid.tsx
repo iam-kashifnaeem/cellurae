@@ -1,7 +1,6 @@
-import { useEffect, useState } from "react";
 import { Link } from "react-router-dom";
 import { motion } from "framer-motion";
-import { supabase } from "@/integrations/supabase/client";
+import { publishedProducts } from "@/data/digitalProducts";
 import { ArrowRight, Sparkles } from "lucide-react";
 import { resolveOriginalPriceCents } from "@/lib/pricing";
 
@@ -18,20 +17,8 @@ export interface PublicProduct {
 }
 
 export const useDigitalProducts = () => {
-  const [products, setProducts] = useState<PublicProduct[]>([]);
-  const [loading, setLoading] = useState(true);
-  useEffect(() => {
-    supabase
-      .from("digital_products")
-      .select("id, slug, title, short_description, whats_included, category, price_cents, compare_at_price_cents, sort_order, cover_image_url")
-      .eq("status", "published")
-      .order("sort_order")
-      .then(({ data }) => {
-        setProducts((data ?? []) as PublicProduct[]);
-        setLoading(false);
-      });
-  }, []);
-  return { products, loading };
+  const products: PublicProduct[] = publishedProducts();
+  return { products, loading: false };
 };
 
 interface Props {

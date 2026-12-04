@@ -30,3 +30,12 @@ dist-ssr
 
 # Original archive (contains .env)
 celluraecom.zip
+
+.env
+.env.*
+!.env.example
+.claude/
+
+# local artifacts
+/Loveable codebase/
+/celluraecom.zip
